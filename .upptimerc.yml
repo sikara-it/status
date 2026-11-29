@@ -11,6 +11,8 @@ sites:
     url: https://ici-et-ailleurs.sikara-it.com/
   - name: Site Sikara
     url: https://sikara-it.com/
+    # Own favicon: the DuckDuckGo favicon cache (Upptime default) still serves the old logo
+    icon: https://sikara-it.com/favicon.svg
 
 status-website:
   cname: status.sikara-it.com
